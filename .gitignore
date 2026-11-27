@@ -1,0 +1,7 @@
+# 记忆插件数据（本地隐藏目录，勿提交）
+.dsh-meow/
+.DS_Store
+
+# 系统/编辑器
+Thumbs.db
+*.swp

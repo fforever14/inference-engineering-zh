@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>推理工程 · Inference Engineering</title>
+  <meta name="description" content="《Inference Engineering》(Philip Kiely) 中文翻译版">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="assets/vendor/vue.css">
+  <style>
+    :root {
+      --theme-color: #2f5d8a;
+      --sidebar-width: 300px;
+    }
+    body { font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; }
+    .sidebar { padding-top: 10px; }
+    .sidebar .app-name-link { font-weight: 600; letter-spacing: 0.02em; }
+    .sidebar-nav > ul > li > p { font-weight: 600; margin: 18px 0 6px; color: #555; }
+    .markdown-section { max-width: 880px; line-height: 1.8; font-size: 16px; }
+    .markdown-section h1 { font-size: 1.9em; }
+    .markdown-section h2 { font-size: 1.45em; border-bottom: 1px solid #eee; padding-bottom: .25em; }
+    .markdown-section h3 { font-size: 1.18em; }
+    .markdown-section h4 { font-size: 1.05em; }
+    .markdown-section img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 8px auto 6px;
+    }
+    .markdown-section blockquote p { margin: 0; }
+    .markdown-section table { display: table; width: 100%; }
+    .markdown-section blockquote { color: #555; border-left: 4px solid var(--theme-color); }
+    .markdown-section code { background: #f5f6f7; }
+    .translation-note { font-size: 13px; color: #777; }
+    .sidebar-nav a { font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div id="app">加载中……</div>
+  <script>
+    window.$docsify = {
+      name: '推理工程',
+      repo: 'fforever14/inference-engineering-zh',
+      homepage: 'README.md',
+      loadSidebar: true,
+      loadNavbar: true,
+      subMaxLevel: 3,
+      maxLevel: 3,
+      auto2top: true,
+      relativePath: true,
+      coverpage: false,
+      executeScript: false,
+      notFoundPage: true,
+      search: {
+        maxAge: 86400000,
+        placeholder: '搜索全文…',
+        noData: '没有找到结果',
+        depth: 3,
+        paths: 'auto'
+      },
+      pagination: {
+        previousText: '上一章',
+        nextText: '下一章',
+        crossChapter: true,
+        crossChapterText: true
+      },
+      copyCode: {
+        buttonText: '复制',
+        errorText: '复制失败',
+        successText: '已复制'
+      }
+    };
+  </script>
+  <script src="assets/vendor/docsify.min.js"></script>
+  <script src="assets/vendor/search.min.js"></script>
+  <script src="assets/vendor/docsify-copy-code.min.js"></script>
+  <script src="assets/vendor/docsify-pagination.min.js"></script>
+</body>
+</html>
